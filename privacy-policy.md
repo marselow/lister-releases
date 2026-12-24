@@ -1,69 +1,70 @@
-# Privacy Policy — Meowl Extension
+# Privacy Policy: Meowl Extension
 
-_Last updated: 2026-05-14_
+_Last updated: 2026-12-24_
 
 This page describes what data the **Meowl Extension** (Chrome browser
-extension) collects and how it is used.
+extension) handles and how it is used.
 
 ## What the extension does
 
-Meowl Extension reads the user's authentication cookie from `eldorado.gg`
-and forwards it to the user's locally-installed **Meowl Lister** desktop
-application over `localhost`. This allows the desktop app to authenticate
-against Eldorado's API on the user's behalf without the user having to
-manually copy and paste their session cookie.
+Meowl Extension passes your marketplace login from Chrome to the
+**Meowl Lister** desktop app installed on your own computer, so you do not
+have to copy your session by hand. It works with `eldorado.gg` and, only if
+you turn it on, with `u7buy.com`.
 
-## Data collected
+It does nothing until you paste the pairing code shown by the desktop app.
 
-The extension accesses **one type of data**:
+## Data handled
 
-- **Authentication cookies** issued by `eldorado.gg` to the currently
-  logged-in user.
+The extension handles **authentication information** only:
 
-The extension does **not** access, collect, or transmit:
+- **Eldorado:** the cookies of `eldorado.gg` in your browser, which include
+  your login session.
+- **U7BUY (optional):** a single cookie, `u7CookieConfig`, which holds your
+  login session. The extension can read it only after you press **Add** in the
+  extension and accept the permission request from Chrome.
 
-- Personal information (name, address, email, age, ID numbers)
-- Health information
-- Financial or payment information
-- Personal communications (emails, messages)
-- Location data
-- Web browsing history
-- User activity (clicks, keystrokes, mouse movement)
-- Page content (text, images, audio, video)
+The extension does not read web pages, browsing history, messages, payment
+information, location, clicks or keystrokes.
 
 ## How the data is used
 
-Cookies are read only from `eldorado.gg` and forwarded **only to**
-`http://127.0.0.1` (localhost) on a port chosen by the user's locally
-installed Meowl Lister desktop app. Cookies are never sent to a remote
-server, never sold, never shared with third parties, and never stored
-beyond the user's own machine.
+- The login is sent only to the Meowl Lister app on the same computer, through
+  a local connection (`127.0.0.1`), and sent again when it changes.
+- The app uses it to access your own account on that marketplace, as you.
+- When the app renews your U7BUY login, the extension updates that same cookie
+  in Chrome so that you stay signed in there.
+
+The extension does not send data to our servers or to any other remote server.
+The data is not sold, not shared with third parties, not used for advertising
+and not used for anything unrelated to linking your stores to the app.
 
 ## Storage
 
-The extension uses Chrome `storage` only to remember the local port that
-the desktop app is listening on. No user identifiers, session content, or
-personal data is persisted.
-
-## Third parties
-
-The extension does not communicate with any third-party service. All data
-flow is strictly between the user's browser and the user's own local
-desktop application.
+The extension uses Chrome's local `storage` to keep the pairing code, the
+connection status and which stores are turned on. Your login cookies are not
+saved in the extension's storage.
 
 ## Remote code
 
-The extension does not load or execute any code from remote sources. All
-JavaScript is bundled in the published package.
+The extension does not load or run code from remote sources. All of its code is
+included in the published package.
 
 ## Permissions
 
 | Permission | Why |
 | --- | --- |
-| `cookies` | Read the user's Eldorado.gg session cookie. |
-| `host_permissions` for `*://*.eldorado.gg/*` | Required to read cookies on the Eldorado domain. |
-| `storage` | Remember the local port where the desktop app is listening. |
-| `alarms` | Periodically re-sync the cookie when the user's session refreshes. |
+| `cookies` | Read your marketplace login, notice when it changes, and keep the U7BUY login up to date in Chrome. |
+| Access to `eldorado.gg` | Required by Chrome to read the cookies of that site. |
+| Access to `u7buy.com` (optional) | Same, for U7BUY. Requested only when you press **Add**. |
+| `storage` | Keep the pairing code, the connection status and which stores are on. |
+| `alarms` | Try to connect to the desktop app again when it was closed. |
+
+## Your control
+
+- Turn a store off in the desktop app and the extension stops reading it.
+- Remove access to a site at any time in Chrome's extension settings.
+- Uninstalling the extension deletes everything it stored.
 
 ## Children's data
 
@@ -71,9 +72,9 @@ The extension does not knowingly collect data from children.
 
 ## Changes to this policy
 
-This policy may be updated when the extension's functionality changes.
-Updates will be published at the same URL.
+This policy may be updated when the extension changes. Updates are published at
+this same address.
 
 ## Contact
 
-For questions or removal requests, email: **quitetemarcelo12@gmail.com**
+Questions or requests: **quitetemarcelo12@gmail.com**
