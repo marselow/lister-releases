@@ -1,6 +1,6 @@
 # Privacy Policy: Meowl Extension
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-27_
 
 This page describes what data the **Meowl Extension** (Chrome browser
 extension) handles and how it is used.
@@ -12,7 +12,10 @@ Meowl Extension passes your marketplace login from Chrome to the
 have to copy your session by hand. It works with `eldorado.gg` and, only if
 you turn it on, with `u7buy.com`.
 
-It does nothing until you paste the pairing code shown by the desktop app.
+It sends nothing to the app until you paste the pairing code shown by it.
+
+It can also copy an encrypted **login code** for Meowl Cloud Delivery, only when
+you press **Copy login code**.
 
 ## Data handled
 
@@ -35,9 +38,16 @@ information, location, clicks or keystrokes.
 - When the app renews your U7BUY login, the extension updates that same cookie
   in Chrome so that you stay signed in there.
 
+- When you press **Copy login code**, the extension encrypts your Eldorado login
+  cookies on your computer and puts the result on your clipboard. The extension
+  does not send it anywhere: you choose where to paste it. Only the Meowl Cloud
+  Delivery server can decrypt it, and it uses the login to read your orders and
+  answer their buyers for you. You can remove it at any time in the Cloud
+  Delivery panel on Discord.
+
 The extension does not send data to our servers or to any other remote server.
 The data is not sold, not shared with third parties, not used for advertising
-and not used for anything unrelated to linking your stores to the app.
+and not used for anything unrelated to linking your stores to Meowl.
 
 ## Storage
 
